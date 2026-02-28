@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pymupdf
+pytesseract
+pillow
+opencv-python
+sentence-transformers
+chromadb
+python-dotenv
+numpy
+pandas
